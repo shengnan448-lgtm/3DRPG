@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 954ea6c42b3269f40be3733d420f224a, type: 3}
+  m_Name: Dialogue_SO_Complete
+  m_EditorClassIdentifier: 
+  dialoguePieces:
+  - id: 0
+    dialoguePiece_ID: 1
+    image: {fileID: 0}
+    dialoguePiece_Content: "\u606D\u559C\u4F60\uFF0C\u52C7\u58EB\uFF0C\u8FD9\u662F\u7ED9\u4F60\u7684\u5956\u52B1"
+    dialogueOptions:
+    - option_Content: "\u8C22\u8C22\u4F60"
+      targetID: 2
+      takeQuest: 1
+      quest_SO: {fileID: 11400000, guid: 95401b65aa72bed46a8404548cd0dbcb, type: 2}
+  - id: 0
+    dialoguePiece_ID: 2
+    image: {fileID: 0}
+    dialoguePiece_Content: "\u2026\u2026"
+    dialogueOptions: []

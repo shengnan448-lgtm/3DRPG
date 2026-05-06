@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f26a4e5d5d4a794884896a134db719d, type: 3}
+  m_Name: Quest_SO
+  m_EditorClassIdentifier: 
+  questName: "\u6D88\u706D\u6363\u86CB\u5206\u5B50"
+  description: "\u554A\u554A\u554A\u554A\u554A\u554A\u554A\u554A"
+  isStarted: 0
+  isComplete: 0
+  isFinished: 0
+  quest_Requires_Lists:
+  - targetName: Mushroom
+    currentAmount: 0
+    targetAmount: 3
+  - targetName: SlimePolyart
+    currentAmount: 0
+    targetAmount: 1
+  items:
+  - item_SO: {fileID: 11400000, guid: 1cd34cdcaddac974b98717aee95f8103, type: 2}
+    amount: 1
+  - item_SO: {fileID: 11400000, guid: 7958dbbfd1ed11c4e8a41d29078c6bd4, type: 2}
+    amount: -3

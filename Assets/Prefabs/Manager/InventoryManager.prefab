@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1292058300278021886
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1292058300278021884}
+  - component: {fileID: 1292058300278021887}
+  m_Layer: 0
+  m_Name: InventoryManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1292058300278021884
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1292058300278021886}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1292058300278021887
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1292058300278021886}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb400aec02e5dc34e967b57901b05365, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DragCanvasTransform: {fileID: 0}
+  bag_SO_Template: {fileID: 11400000, guid: 1bd407215a9c6b948baabc2d37330887, type: 2}
+  action_SO_Template: {fileID: 11400000, guid: 3d336ae7b312046409c7c8acb6360d30, type: 2}
+  weapon_SO_Template: {fileID: 11400000, guid: 0372edebf68dfcd41870aff0996317cd, type: 2}
+  shield_Bag_SO_Template: {fileID: 11400000, guid: 91a433a308f66c04891523a8a21bb37d, type: 2}
+  bag_SO: {fileID: 11400000, guid: 1bd407215a9c6b948baabc2d37330887, type: 2}
+  action_Bag_SO: {fileID: 11400000, guid: 3d336ae7b312046409c7c8acb6360d30, type: 2}
+  weapon_Bag_SO: {fileID: 11400000, guid: 0372edebf68dfcd41870aff0996317cd, type: 2}
+  shield_Bag_SO: {fileID: 11400000, guid: 91a433a308f66c04891523a8a21bb37d, type: 2}
+  bagUI_Contain: {fileID: 0}
+  action_Bag_SO_ContainUI: {fileID: 0}
+  weapon_Bag_SO_ContainUI: {fileID: 0}
+  shield_Bag_SO_ContainUI: {fileID: 0}
+  toolTipUI: {fileID: 0}
+  healthText: {fileID: 0}
+  attackText: {fileID: 0}
